@@ -113,6 +113,7 @@ flowchart LR
 **开源项目：**
 - **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
 - **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
+- **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
 
 <a href="https://www.youtube.com/watch?v=l67ilza4aGk"><img src="assets/demo-poster.jpg" width="560" alt="gemini-mcp-docs-agent 演示视频"></a>
 
@@ -147,6 +148,7 @@ Linux、网络、安全、云原生和 SRE 可观测性，为 AI 应用提供部
 
 记录真实实验、技术取舍和 AI 工作流方法，持续从实践中修正认知。
 
+- 🪟 [Windows 11 原生治理后台 PCDN 上传与缓存膨胀：A/B/C 分层 QoS 与 Fail-Closed 安全清理实战](https://api-cloud.cc/blog-win11-pcdn-native-governance.html)
 - 🛡️ [一个伪装成 kworker 的后门：KVM VPS 上 qemu-guest-agent 的风险、取证与最小权限加固](https://github.com/pittzhang20260507/vps-qga-guard/blob/main/docs/postmortem-zh.md)
 - 🧠 [AI Agent 的第二道门槛：当能力开始超过边界](https://api-cloud.cc/blog-agent-second-threshold.html)
 - 🏗️ [当 AI 跌入凡间：AI 时代真正需要什么基础设施？](https://api-cloud.cc/blog-ai-mortal-infrastructure.html)
