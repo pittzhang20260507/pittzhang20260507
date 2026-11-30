@@ -111,10 +111,10 @@ flowchart LR
 | ⚙️ | **K3s 故障切换与可观测 Lab** | 验证多入口故障切换与监测链路，沉淀可复用的部署与排障实践 |
 
 **开源项目（按时间倒序）：**
-- `2026-11` **[ai-cli-voice-notify](https://github.com/pittzhang20260507/ai-cli-voice-notify)** —— Windows 11 + WSL2 多 AI 编码助手（AGY / Codex / Grok / Claude Code）原生语音播报钩子与 iStoreOS Docker 远程 SSH 反向转发方案（零第三方常驻软件，附数学铃声生成器）。
-- `2026-11` **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
-- `2026-11` **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
-- `2026-10` **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
+- `2026-11-30` **[ai-cli-voice-notify](https://github.com/pittzhang20260507/ai-cli-voice-notify)** —— Windows 11 + WSL2 多 AI 编码助手（AGY / Codex / Grok / Claude Code）原生语音播报钩子与 iStoreOS Docker 远程 SSH 反向转发方案（零第三方常驻软件，附数学铃声生成器及 RTX 4090 + Qwen3-TTS / faster-whisper / librosa F0 声学 QA 技术栈）。
+- `2026-11-29` **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
+- `2026-11-28` **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
+- `2026-10-01` **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
 
 <a href="https://www.youtube.com/watch?v=l67ilza4aGk"><img src="assets/demo-poster.jpg" width="560" alt="gemini-mcp-docs-agent 演示视频"></a>
 
