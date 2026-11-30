@@ -110,10 +110,11 @@ flowchart LR
 | 🌐 | **多节点安全运维** | 自动化访问控制、日志联动、逐台验证与可回滚变更 |
 | ⚙️ | **K3s 故障切换与可观测 Lab** | 验证多入口故障切换与监测链路，沉淀可复用的部署与排障实践 |
 
-**开源项目：**
-- **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
-- **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
-- **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
+**开源项目（按时间倒序）：**
+- `2026-11` **[ai-cli-voice-notify](https://github.com/pittzhang20260507/ai-cli-voice-notify)** —— Windows 11 + WSL2 多 AI 编码助手（AGY / Codex / Grok / Claude Code）原生语音播报钩子与 iStoreOS Docker 远程 SSH 反向转发方案（零第三方常驻软件，附数学铃声生成器）。
+- `2026-11` **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
+- `2026-11` **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
+- `2026-10` **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
 
 <a href="https://www.youtube.com/watch?v=l67ilza4aGk"><img src="assets/demo-poster.jpg" width="560" alt="gemini-mcp-docs-agent 演示视频"></a>
 
@@ -148,17 +149,18 @@ Linux、网络、安全、云原生和 SRE 可观测性，为 AI 应用提供部
 
 记录真实实验、技术取舍和 AI 工作流方法，持续从实践中修正认知。
 
-- 🪟 [Windows 11 原生治理后台 PCDN 上传与缓存膨胀：A/B/C 分层 QoS 与 Fail-Closed 安全清理实战](https://api-cloud.cc/blog-win11-pcdn-native-governance.html)
-- 🛡️ [一个伪装成 kworker 的后门：KVM VPS 上 qemu-guest-agent 的风险、取证与最小权限加固](https://github.com/pittzhang20260507/vps-qga-guard/blob/main/docs/postmortem-zh.md)
-- 🧠 [AI Agent 的第二道门槛：当能力开始超过边界](https://api-cloud.cc/blog-agent-second-threshold.html)
-- 🏗️ [当 AI 跌入凡间：AI 时代真正需要什么基础设施？](https://api-cloud.cc/blog-ai-mortal-infrastructure.html)
-- 🔗 [AI 企业落地的真正分水岭：不是本地还是云端，而是链路有多长](https://api-cloud.cc/blog-enterprise-ai-long-horizon-watershed.html)
-- 📄 [AI 应用开发项目：从征信 PDF 到结构化 JSON 的多模型智能处理系统](https://api-cloud.cc/blog-credit-report-multi-model-extraction.html)
-- ⚡ [AI 真正的生产力，不只来自模型](https://api-cloud.cc/blog-ai-productivity-environment.html)
-- 👓 [AI 眼镜不该是一台小电脑，而应该成为云端 AI 的现实世界终端](https://api-cloud.cc/blog-ai-glasses-cloud-context-computing.html)
-- 🌊 [AI 时代的浪潮：创造者与被挑战者](https://api-cloud.cc/blog-ai-era-creators-challengers.html)
-- ⏳ [记录 Codex 的一次"时空穿越"](https://api-cloud.cc/blog-codex-temporal-resurrection.html)
-- ⚔️ [最荒诞的江湖：名门正派还在论剑，散人已经布下了诛仙阵](https://api-cloud.cc/blog-wuxia-ai-jianghu.html)
+- `2026-11-30` 🔊 [在 Windows 11 + WSL2 给 AI 编码助手加语音播报](https://api-cloud.cc/blog-ai-cli-voice-notify.html)
+- `2026-11-29` 🪟 [Windows 11 原生治理后台 PCDN 上传与缓存膨胀：A/B/C 分层 QoS 与 Fail-Closed 安全清理实战](https://api-cloud.cc/blog-win11-pcdn-native-governance.html)
+- `2026-11-28` 🛡️ [一个伪装成 kworker 的后门：KVM VPS 上 qemu-guest-agent 的风险、取证与最小权限加固](https://github.com/pittzhang20260507/vps-qga-guard/blob/main/docs/postmortem-zh.md)
+- `2026-09-18` 🔗 [AI 企业落地的真正分水岭：不是本地还是云端，而是链路有多长](https://api-cloud.cc/blog-enterprise-ai-long-horizon-watershed.html)
+- `2026-09-17` 📄 [AI 应用开发项目：从征信 PDF 到结构化 JSON 的多模型智能处理系统](https://api-cloud.cc/blog-credit-report-multi-model-extraction.html)
+- `2026-09-17` 👓 [AI 眼镜不该是一台小电脑，而应该成为云端 AI 的现实世界终端](https://api-cloud.cc/blog-ai-glasses-cloud-context-computing.html)
+- `2026-09-03` 🏗️ [当 AI 跌入凡间：AI 时代真正需要什么基础设施？](https://api-cloud.cc/blog-ai-mortal-infrastructure.html)
+- `2026-08-30` ⚔️ [最荒诞的江湖：名门正派还在论剑，散人已经布下了诛仙阵](https://api-cloud.cc/blog-wuxia-ai-jianghu.html)
+- `2026-08-28` ⚡ [AI 真正的生产力，不只来自模型](https://api-cloud.cc/blog-ai-productivity-environment.html)
+- `2026-08-25` ⏳ [记录 Codex 的一次"时空穿越"](https://api-cloud.cc/blog-codex-temporal-resurrection.html)
+- `2026-08-16` 🧠 [AI Agent 的第二道门槛：当能力开始超过边界](https://api-cloud.cc/blog-agent-second-threshold.html)
+- `2026-08-16` 🌊 [AI 时代的浪潮：创造者与被挑战者](https://api-cloud.cc/blog-ai-era-creators-challengers.html)
 
 <br>
 
