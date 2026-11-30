@@ -111,8 +111,8 @@ flowchart LR
 | ⚙️ | **K3s 故障切换与可观测 Lab** | 验证多入口故障切换与监测链路，沉淀可复用的部署与排障实践 |
 
 **开源项目（按时间倒序）：**
-- `2026-11-30` **[local-tts-qa-studio](https://github.com/pittzhang20260507/local-tts-qa-studio)** —— 端侧 Hooks 工程 + GPU 算力 / 音频 QA 流水线：本地 GPU（`Qwen3-TTS` 声线设计 & 授权克隆）与 CPU（`Kokoro-82M`）批量声库合成 + 3 道自动化 QA 门禁（`faster-whisper` ASR + `librosa.yin` F0 性别防漂移 + `ffmpeg` 2-Pass EBU R128 母带）。
-- `2026-11-30` **[ai-cli-voice-notify](https://github.com/pittzhang20260507/ai-cli-voice-notify)** —— Windows 11 + WSL2 多 AI 编码助手（AGY / Codex / Grok / Claude Code）原生语音播报钩子与 iStoreOS Docker 远程 SSH 反向转发方案（零第三方常驻软件，配套 `local-tts-qa-studio` 声库流水线）。
+- `2026-11-30` **[local-tts-qa-studio](https://github.com/pittzhang20260507/local-tts-qa-studio)** —— **本地 GPU 工程治理：批量语音合成与三阶段声学 QA 流水线**（可控声库构建与全自动质量门禁：Qwen3-TTS 声线设计/授权克隆 + Kokoro CPU + faster-whisper ASR + librosa F0 防漂移 + EBU R128 母带）。
+- `2026-11-30` **[ai-cli-voice-notify](https://github.com/pittzhang20260507/ai-cli-voice-notify)** —— **多 AI 编码 CLI 生命周期 Hooks 编排与跨端语音播报**（AI Coding Agent 异步任务可观测与审批阻塞分流：AGY / Codex / Grok / Claude Code 原生 Hooks + 跨容器 SSH RemoteForward 转发）。
 - `2026-11-29` **[win11-pcdn-guard](https://github.com/pittzhang20260507/win11-pcdn-guard)** —— Windows 11 原生 P2P/PCDN 后台上传限速与安全缓存治理工具集（A/B/C 分层 Policy-based QoS 不反压高速下载 + 4 层非跟随重解析点防误删沙箱 + 真实退出码计划任务，零第三方常驻软件）。
 - `2026-11-28` **[vps-qga-guard](https://github.com/pittzhang20260507/vps-qga-guard)** —— 面向 Linux KVM VPS 的轻量级纯 Bash 入侵检测与 `qemu-guest-agent` 最小权限加固方案（伪装内核线程 / 基线外端口 / 非软件包 systemd / QGA 高危调用告警，零额外依赖）。
 - `2026-10-01` **[gemini-mcp-docs-agent](https://github.com/pittzhang20260507/gemini-mcp-docs-agent)** —— 只依据官方文档回答运维问题、并给出精确出处的 MCP 服务 + Agent（Gemini + Vertex AI Search）。
@@ -150,7 +150,7 @@ Linux、网络、安全、云原生和 SRE 可观测性，为 AI 应用提供部
 
 记录真实实验、技术取舍和 AI 工作流方法，持续从实践中修正认知。
 
-- `2026-11-30` 🔊 [在 Windows 11 + WSL2 给 AI 编码助手加语音播报](https://api-cloud.cc/blog-ai-cli-voice-notify.html)
+- `2026-11-30` 🔊 [多 AI 编码 CLI 生命周期 Hooks 编排与跨端语音播报](https://api-cloud.cc/blog-ai-cli-voice-notify.html)
 - `2026-11-29` 🪟 [Windows 11 原生治理后台 PCDN 上传与缓存膨胀：A/B/C 分层 QoS 与 Fail-Closed 安全清理实战](https://api-cloud.cc/blog-win11-pcdn-native-governance.html)
 - `2026-11-28` 🛡️ [一个伪装成 kworker 的后门：KVM VPS 上 qemu-guest-agent 的风险、取证与最小权限加固](https://github.com/pittzhang20260507/vps-qga-guard/blob/main/docs/postmortem-zh.md)
 - `2026-09-18` 🔗 [AI 企业落地的真正分水岭：不是本地还是云端，而是链路有多长](https://api-cloud.cc/blog-enterprise-ai-long-horizon-watershed.html)
